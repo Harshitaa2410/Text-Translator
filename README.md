@@ -55,8 +55,8 @@ npm install
 Copy `.env.example` to `.env` (or edit the existing `.env` file) in the project root:
 
 ```env
-VITE_RAPIDAPI_KEY=your_actual_rapidapi_key_here
-VITE_RAPIDAPI_HOST=google-translate1.p.rapidapi.com
+VITE_RAPIDAPI_KEY=5d9034120cmsha6fd86478feefd8p1d6f5bjsna7186331c146
+VITE_RAPIDAPI_HOST=translateai.p.rapidapi.com
 ```
 
 > **Note:** Restart the Vite dev server after editing `.env` so Vite picks up the updated environment variables.
